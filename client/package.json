@@ -1,0 +1,25 @@
+{
+  "name": "@local-json-fabric/client",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./dist/fabric.mjs"
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsup src/fabric.ts --format esm,iife --dts --clean --global-name LocalJsonFabric --outDir dist",
+    "check": "tsc --noEmit"
+  },
+  "dependencies": {
+    "ky": "^1.2.3",
+    "nanoid": "^5.1.4",
+    "zod": "^3.24.2"
+  },
+  "devDependencies": {
+    "tsup": "^8.3.6",
+    "typescript": "^5.8.2"
+  }
+}

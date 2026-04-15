@@ -1,0 +1,18 @@
+{
+  "name": "json-fabric",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "server",
+    "client"
+  ],
+  "scripts": {
+    "dev:server": "npm --workspace server run dev",
+    "build:client": "npm --workspace client run build",
+    "check": "npm --workspace server run check && npm --workspace client run check"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
